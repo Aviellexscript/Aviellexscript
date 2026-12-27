@@ -1,1 +1,1 @@
-getgenv().KOONS_ID = "koons_35d3da1d98726464" loadstring(game:HttpGet("https://koons.wtf/game/mm2"))()
+loadstring(game:HttpGet("https://api.elysium-on.top/files/v4/loaders/f243bddbc203d83cdc32c83a168c21edfb.lua"))()
